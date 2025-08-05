@@ -1,0 +1,118 @@
+.dvHeader {
+    position: relative;
+    height: 10vh;
+}
+
+.dvMenu {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    border: 1px solid var(--border-gradient, #424141);
+    /* border-image: linear-gradient(45deg, #ff6ec4, #7873f5) 1; */
+    padding: 8px;
+    gap: 10px;
+    position: relative;
+    left: 10px;
+    top: 10px;
+    float: left;
+
+}
+
+.dvAvatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    border: 1px solid var(--border-gradient, #424141);
+    padding: 8px;
+    gap: 10px;
+    position: relative;
+    right: 10px;
+    top: 10px;
+    float: right;
+}
+
+.videoContainer {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    /* Ensures consistent video height */
+    height: 50vh;
+    margin-top: 20%;
+}
+
+.video {
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    width: inherit;
+}
+
+.overlayImage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    pointer-events: none;
+    height: 36vh;
+}
+
+.dvBtn {
+    text-align: center;
+    margin-top: 20%;
+}
+
+.button {
+    font-family: Geist;
+    font-weight: 500;
+    line-height: 24px;
+    word-wrap: break-word;
+    background-color: #171717;
+    color: #FFFFFF;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+
+@media (max-width: 600px) {
+    .overlay-image {
+        width: 80%;
+    }
+}
+.btnMAPrimary {
+    background: rgb(207, 69, 0);
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-family: Mark Offc For MC;
+}
+
+.autoImage {
+    height: auto;
+    width: -webkit-fill-available;
+    aspect-ratio: auto;
+}
+
+.dvOfferAccept {
+    text-align: center;
+    margin-top: 10%;
+}
+
+
+.overlayImg {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    
+    /* adjust size as needed */
+    
+    
+    /* optional: makes it circular */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+    /* optional: adds subtle shadow */
+}

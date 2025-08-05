@@ -1,0 +1,70 @@
+.dock-title {
+    color: white;
+    text-align: left;
+    font-family: 'MarkMC', sans-serif;
+    font-size: 16.64px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-left: 51px;
+    margin-bottom: 10px;
+
+}
+
+.dock-check {
+    display: inline-flex;
+    padding: 10px;
+    font-family: 'MarkMC', sans-serif;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.dock-result {
+    margin-top: 11px;
+    color: rgba(255, 255, 255, 0.75);
+    text-align: right;
+    font-family: 'MarkMC', sans-serif;
+    font-size: 16.64px;
+    font-size: 17.92px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-align: center;
+}
+
+.dock-result-container {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+}
+
+.dock-image {
+    height: 202px;
+    display: flex;
+    margin-top: 11px;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-image: url('../../assets/images/tetris.png');
+    background-size: cover;
+}
+
+.dock-unlock-1 {
+    margin: auto;
+    height: 400px;
+    display: flex;
+    margin-top: 20px;
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-image: url('../../assets/images/unlock1.png');
+    background-size: cover;
+}

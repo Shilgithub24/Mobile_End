@@ -1,0 +1,13 @@
+  .spaceshootinginstruction {
+      margin: auto;
+      display: flex;
+      width: 95%;
+      justify-content: center;
+      height: 608px;
+      align-items: center;
+      background-color: black;
+      background-size: cover;
+      background-position: center;
+      background-image: url('../../assets/images/spaceshootingintro.png');
+      background-size: cover;
+  }

@@ -1,0 +1,9 @@
+.dvHeader {
+    display: flex;
+    width: 430px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 7px 279px;
+    flex-wrap: wrap;
+}

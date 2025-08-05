@@ -1,0 +1,68 @@
+.navigation-controls {
+    margin-left: 15px;
+    margin-right: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    padding-top: 14px;
+
+  }
+  
+  .nav-profile {
+     height: 40px;
+     width: 40px;
+     background-color: lightgray;
+     border-radius: 20px;
+     border: 1px solid rgba(244, 244, 244, 0.31);
+  }
+
+  .nav-profile-wrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(244, 244, 244, 0.31);
+    background-color: lightgray;
+    cursor: pointer;
+  }
+  
+  .nav-profile-img {
+    position: absolute;
+    width: calc(600px * (40 / 180));   /* 实际图片尺寸 */
+    height: calc(1024px * (40 / 200)); /* 实际图片尺寸 */
+    left: calc(-210px * (40 / 180));
+    top: calc(-90px * (40 / 200));
+  }
+  
+  .nav-left,
+  .nav-right {
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .nav-left:hover,
+  .nav-right:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+  
+  .nav-left{
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('../../assets/images/menu.png');
+  }
+
+  .nav-right{
+    background-color: black;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('../../assets/images/profile.png');
+  }

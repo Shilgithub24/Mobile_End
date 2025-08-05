@@ -1,0 +1,52 @@
+.wordgame-image {
+    margin: auto;
+    height: 182px;
+    display: flex;
+    width: 321px;
+    border-radius: 11.143px;
+    border: 0.507px solid rgba(255, 255, 255, 0.75);
+    background: url(<path-to-image>) lightgray 50% / contain no-repeat;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-image: url('../../assets/images/crossword1.png');
+    background-size: cover;
+}
+
+.word-game-note {
+    margin-top: 10px;
+    color: #18A886;
+    text-align: center;
+    font-family: "MarkMC";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+.word-game-note-2 {
+    margin-top: 10px;
+    color: white;
+    text-align: center;
+    font-family: "MarkMC";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+
+.dock-unlock-2 {
+  
+    height: 561px;
+    display: flex;
+    margin-top: -20px;
+    width: 95%;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-image: url('../../assets/images/unlock2.png');
+    background-size: cover;
+}

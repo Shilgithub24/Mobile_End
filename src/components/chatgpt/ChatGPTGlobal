@@ -1,0 +1,6 @@
+// global.js
+export let imageEditResponse = null;
+
+export function setImageEditResponse(url) {
+  imageEditResponse = url;
+}

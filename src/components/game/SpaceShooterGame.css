@@ -1,0 +1,323 @@
+body{
+  background-color: black;
+}
+
+.game-container {
+  background-color: black;
+  position: relative;
+  width: 100vw;
+  height: 60%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #333;
+  background-color: black;
+  touch-action: manipulation;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  margin: 0 auto;
+}
+
+.game-layout {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: calc(100% - 50px); /* Leave space for controls at bottom */
+}
+
+.words-panel {
+  width: 90px;
+  background-color: rgba(30, 30, 30, 0.8);
+  border-radius: 6px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.words-panel h3 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 5px;
+  color: #9333ea;
+  font-size: 14px;
+}
+
+.words-count {
+  text-align: center;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.words-count span {
+  color: #9333ea;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.words-list {
+  overflow-y: auto;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.word-item {
+  color: white;
+  background-color: rgba(50, 50, 50, 0.8);
+  margin-bottom: 4px;
+  padding: 4px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  font-size: 8px;
+}
+
+.word-number {
+  width: 16px;
+  height: 16px;
+  background-color: #9333ea;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 4px;
+  font-size: 8px;
+  font-weight: bold;
+}
+
+.no-words {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  width: 100%;
+  font-size: 10px;
+}
+
+.canvas-container {
+  position: relative;
+  flex-grow: 1;
+  width: 260px;
+  height: 100%;
+}
+
+.canvas-container canvas {
+  border: 2px solid #9333ea;
+  background-color: black;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+.ui-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.score-display {
+  color: white;
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.timer-display {
+  color: white;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.time-remaining {
+  color: white;
+  position: absolute;
+  top: 35px;
+  right: 8px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+.time-warning {
+  color: #f87171;
+}
+
+.start-screen,
+.victory-screen,
+.timeout-screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 90%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.8);
+  pointer-events: auto;
+  padding: 0 10px;
+  z-index: 10;
+}
+
+.timeout-screen {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.timeout-message {
+  color: #f87171;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.start-screen h1,
+.victory-screen h1,
+.timeout-screen h1 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.start-screen p,
+.victory-screen p,
+.timeout-screen p {
+  margin-bottom: 3px;
+  text-align: center;
+  max-width: 100%;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.start-screen button,
+.victory-screen button,
+.timeout-screen button {
+  background-color: #9333ea;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+  margin-top: 10px;
+}
+
+.timeout-btn {
+  background-color: #f87171 !important;
+}
+
+.controls {
+  position: relative;
+  height: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  pointer-events: auto;
+  z-index: 5;
+  background-color: rgba(20, 20, 20, 0.8);
+  border-top: 1px solid #333;
+}
+
+.control-btn {
+  background-color: rgba(147, 51, 234, 0.7);
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 55px;
+  height: 40px;
+  pointer-events: auto;
+  display: block;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.shoot-btn {
+  background-color: rgba(220, 38, 38, 0.7);
+  width: 85px;
+  font-weight: bold;
+}
+
+.left-btn,
+.right-btn {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.status {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 3px;
+  font-size: 9px;
+  color: #4ade80;
+}
+
+.time-display {
+  font-family: monospace;
+  font-weight: bold;
+  color: #9333ea;
+}
+
+.mobile-instructions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.mobile-instructions p {
+  margin-bottom: 2px;
+}
+
+/* Responsive adjustments for different phone sizes */
+@media screen and (max-height: 700px) {
+  .game-container {
+    height: 100vh;
+    max-height: 100vh;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .game-container {
+    width: 100vw;
+    max-width: 350px;
+  }
+
+  .canvas-container {
+    width: calc(100% - 90px);
+  }
+}
+
+
+.button-container {
+  margin: auto;
+  z-index: 1;
+  width: 120px;
+  height: 30px;
+ 
+}

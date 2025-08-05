@@ -1,0 +1,53 @@
+.initial-screen{
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url('/src/assets/images/start1.png');
+}
+
+.button-container {
+  position: absolute;
+  bottom:20px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.start-icon {
+  margin-top: 29px;
+  background-image: url('../../assets/images/tap.png');
+  width: 32px;
+  height: 32px;
+}
+
+.start-button:hover {
+  background-color: #ea580c;
+  /* Tailwind's orange-600 */
+}
+
+.primary-button-start {
+  min-width: 150px;
+  color: #FFF;
+  text-align: center;
+  font-family: 'MarkMC', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  background-color: #CF4500;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 9999px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+}

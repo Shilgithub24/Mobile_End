@@ -1,0 +1,32 @@
+.radio-label {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    margin-bottom: 10px;
+    /* space between radio buttons */
+    gap: 8px;
+    /* space between text and radio circle */
+    cursor: pointer;
+}
+input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: gray;
+  border: 2px solid black;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+input[type="radio"]:checked::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background-color: black;
+  border-radius: 50%;
+}

@@ -1,0 +1,156 @@
+
+.code-input-container {
+    margin-top: 22px;
+    border-radius: 15px;
+    border: 1px solid #666;
+    background: #00000040;
+    height: 447px;
+    flex-shrink: 0;
+    
+}
+
+.insert-container {
+    height: 46px;
+    flex-shrink: 0;
+    background: rgba(0, 0, 0, 0.27);
+    color: rgba(255, 255, 255, 0.67);
+    text-align: center;
+    font-family: MarkMC;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 114%;
+    width: 100%;
+    /* 18.24px */
+}
+
+.code-input {
+    
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    /* center horizontally */
+    align-items: center;
+    /* center vertically if needed */
+    margin: auto;
+    /* some breathing space around */
+
+}
+
+.code-box {
+    width: 30px;
+    /* responsive width relative to font size */
+    height: 40px;
+    /* square input */
+    font-size: 14px ;
+    /* 24px if root is 16px */
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #FFF;
+    background: rgba(52, 83, 74, 0.76);
+    appearance: none;
+    -webkit-appearance: none;
+    outline: none;
+    box-sizing: border-box;
+}
+
+
+.code-inputs input:focus {
+    outline: none;
+    border-color: #00d1ff;
+    box-shadow: 0 0 5px #00d1ff;
+}
+
+.astronot-container {
+    margin-top: 15px;
+    margin-bottom: 21px;
+    display: flex;
+    justify-content: center;
+    /* Centers horizontally */
+    align-items: center;
+}
+
+.astronaut-placeholder {
+
+    background-image: url('../../assets/images/astronot.png');
+    font-style: italic;
+    color: #ccc;
+    background-position: center;
+    background-size: cover;
+    width: 229.932px;
+    height: 178.749px;
+    flex-shrink: 0;
+    border-radius: 11.812px;
+    justify-content: center;
+    /* Centers horizontally */
+    align-items: center;
+    /* Centers vertically */
+
+}
+
+.buttons,
+.buttons-verifying {
+    display: flex;
+    height: 36px;
+    padding: 6px 19px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.buttons-fullwidth {
+    width: 236px;
+    height: 36px;
+    margin-bottom: 10px;
+    padding: 6px 19px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    padding: 10px;
+
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+
+.button-full {
+    width: 233px;
+    display: flex;
+    height: 36px;
+    padding: 6px 19px;
+    margin-bottom: 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-right: 10px;
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+.button-small:first-child {
+    margin-right: 10px;
+}
+
+.button-small {
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #34534A;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #34534A;
+}

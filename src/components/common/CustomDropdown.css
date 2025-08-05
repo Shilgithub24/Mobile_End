@@ -1,0 +1,26 @@
+
+  
+  .cvp-label {
+    margin-right: 1rem;
+    color: green;
+    font-weight: bold;
+  }
+  
+  .cvp-select {
+
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    border-color: rgba(52, 83, 74, 0.76);
+    background: rgba(52, 83, 74, 0.76);
+    color: white;
+    font-family: 'MarkMC', sans-serif;
+    color: #FFF;
+    text-align: center;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 110%;
+    cursor: pointer;
+    
+  }
+  

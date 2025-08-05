@@ -1,0 +1,14 @@
+  .dockspacestationwordgame {
+      margin: auto;
+      margin-top: -10px;
+      display: flex;
+      width: 95%;
+      justify-content: center;
+      height: 684px;
+      align-items: center;
+      background-color: black;
+      background-size: cover;
+      background-position: center;
+      background-image: url('../../assets/images/crossword.png');
+      background-size: cover;
+  }

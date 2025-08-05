@@ -1,0 +1,11 @@
+.back-button{
+    display: flex;
+    width: 20px;
+    margin-left: 34px;
+    height: 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    background-image: url('../../assets/images/arrow-left.png');
+  }

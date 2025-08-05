@@ -1,0 +1,47 @@
+
+  .globe-unlock1 {
+    margin-top: -20px;
+   margin: auto;
+    display: flex;
+    justify-content: center;
+     height: 561px;
+    align-items: center;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-image: url('../../assets/images/unlock1.png');
+    background-size: cover;
+ 
+  }
+
+  .welcome1 {
+   margin: auto;
+    display: flex;
+    justify-content: center;
+     height: 227px;
+    align-items: center;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-image: url('../../assets/images/welcome1.png');
+    background-size: cover;
+ 
+  }
+  
+  
+  .globe-unlock2 {
+     width: 95%;
+     margin: auto;
+    display: flex;
+    justify-content: center;
+    height: 561px;
+    align-items: center;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-image: url('../../assets/images/unlock2.png');
+    background-size: cover;
+ 
+  }
+  
+  

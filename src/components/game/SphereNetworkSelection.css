@@ -1,0 +1,48 @@
+
+.sphere-network-label {
+    color: #18A886;
+    text-align: left;
+    font-family: 'MarkMC', sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+   
+}
+.sphere-network-label {
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.selection-network-right {
+    display: flex;
+    justify-content: right;
+    padding-left: 10px;
+}
+
+.checkboxList {
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .checkboxItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+  }
+  
+  .customCheckbox {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+  }
+  
+  .checkboxImage {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }

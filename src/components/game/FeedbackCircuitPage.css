@@ -1,0 +1,238 @@
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  font-family: sans-serif;
+  color: white;
+}
+
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.content-overlay {
+  margin-top: 524px;
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-image {
+  width: 260px;
+  max-width: 90%;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.sesion-info-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 30px;
+}
+
+.session-info {
+  color: white;
+  background: #171717;
+  padding: 1rem 2rem;
+  border-radius: 5rem;
+  text-align: center;
+  width: fit-content;
+  margin: 0 auto;
+}
+.session-info div {
+  margin: 0.5rem 0;
+  font-weight: bold;
+}
+
+.feedback-button {
+  margin-top: 80px !important;
+  background-color: #CF4500;
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: transform 0.2s;
+  margin: 0 auto;
+  display: block;
+}
+
+.feedback-button:hover {
+  background-color: #bf360c;
+}
+
+/* Scrollable Image Container Styles */
+.scrollable-image-container {
+  display: flex;
+  overflow-x: auto;
+  padding: 1rem 0;
+  margin-bottom: 2rem; /* Space before session-info */
+  width: 100%;
+  max-width: 90%; /* Adjust based on desired visibility of multiple items */
+  -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+  scrollbar-width: thin; /* For Firefox */
+  scrollbar-color: rgba(255, 255, 255, 0.3) rgba(0, 0, 0, 0.1); /* For Firefox */
+}
+
+/* For Webkit browsers (Chrome, Safari) */
+.scrollable-image-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.scrollable-image-container::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+.scrollable-image-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+.scrollable-image-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.scrollable-image-wrapper {
+  flex: 0 0 auto; /* Prevent items from shrinking */
+  width: 200px; /* Adjust card width as needed */
+  height: auto;
+  margin-right: 1rem;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.scrollable-image-wrapper:last-child {
+  margin-right: 0;
+}
+
+.scrollable-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+
+
+.avatar-img{
+    width: 201px;
+    height: 305px;
+
+}
+
+.ship-image{
+    width: 178px;
+    height: 158px;
+}
+
+.avatar-container-feedback {
+   margin-top: 48px;
+    border-radius: 8px;
+    margin: auto;
+    width: 201px;
+    height: 305px;
+    background-color: antiquewhite;
+    margin-bottom: 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+.feedback-1{
+  width: 100%;
+  height: 932px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  background-image: url('/src/assets/images/feedback1.png');
+}
+
+
+.feedback-2{
+  margin-top: -429px;
+  width: 100%;
+  height: 559px;
+  background-color: black;
+}
+
+/* SpaceStation.css */
+.tappable-sphere{
+
+  width: 100%;
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  /* background-image: url('/src/assets/images/unlockfinish.png'); */
+}
+
+/* SpaceStation.css */
+.feedback-3{
+  padding-top: 48px;
+  width: 100%;
+  height: 938px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  background-image: url('/src/assets/images/moonwalk.png');
+}
+
+.feedback-container {
+    z-index: 1;
+
+}
+
+.navigationContainer {
+  z-index: 2;
+  overflow-y: auto;
+  /* enables vertical scrolling */
+  background-color: transparent;
+  position: fixed;
+  width: 100%;
+}
+.feedback-main-container {
+   top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+.feedback-name{
+  margin-top: 10px;
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+}

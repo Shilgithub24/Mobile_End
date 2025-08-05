@@ -1,0 +1,34 @@
+.leaderboard-container {
+    font-family: "MarkMC";
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+
+}
+
+.congrats-title {
+    color: var(--core-bg-light-white-a-50, rgba(255, 255, 255, 0.50));
+    text-align: center;
+
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+        padding: 20px;
+    /* 36px */
+}
+
+.secondary-title {
+    margin-top: 20px;
+    color: #F16522;
+    text-align: center;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 800;
+    line-height: normal;
+    padding-left: 20px;
+    padding-right: 20px;
+}
